@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Quick Save PDF",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Save the current tab as a PDF without opening print preview. Normal Ctrl+P shortcuts remain unchanged.",
   "permissions": ["activeTab"],
   "background": {
@@ -35,7 +35,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "quick-save-pdf@local.invalid",
+      "id": "quick-save-pdf@anishsjai.github.io",
       "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": ["none"]
