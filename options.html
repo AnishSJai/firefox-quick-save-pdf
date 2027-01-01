@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Save PDF options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <img src="icons/icon-48.png" alt="" width="44" height="44">
+      <div>
+        <h1>Quick Save PDF</h1>
+        <p>Save the current tab as a PDF without opening print preview.</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="shortcut-heading">
+      <h2 id="shortcut-heading">Keyboard shortcut</h2>
+      <div class="shortcut-row">
+        <div>
+          <div class="label">Quick-save PDF</div>
+          <div class="hint">The shortcut is managed and stored by Firefox.</div>
+        </div>
+        <kbd id="current-shortcut" aria-live="polite">…</kbd>
+      </div>
+      <button id="change-shortcut" class="primary" type="button">Change shortcut…</button>
+      <p id="shortcut-error" class="message" role="alert" hidden>Couldn’t open Firefox’s shortcut manager.</p>
+    </section>
+
+    <section aria-labelledby="printing-heading">
+      <h2 id="printing-heading">Printing</h2>
+      <ul class="notes">
+        <li><strong>Quick save</strong> skips print preview and opens the OS Save dialog. Existing files are only replaced after you confirm.</li>
+        <li><strong>Normal print</strong> stays untouched: <kbd>Ctrl</kbd>+<kbd>P</kbd> (<kbd>Cmd</kbd>+<kbd>P</kbd> on macOS) opens Firefox’s usual print preview, where you can print or choose the system dialog.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

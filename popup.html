@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Save PDF</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="hero">
+      <img src="icons/icon-32.png" alt="" width="30" height="30">
+      <div>
+        <h1>Quick Save PDF</h1>
+        <p>Shortcut: <kbd id="current-shortcut" aria-live="polite">…</kbd></p>
+      </div>
+    </header>
+
+    <button id="save" class="primary" type="button">Save as PDF</button>
+
+    <div class="actions">
+      <button id="change-shortcut" type="button">Change shortcut…</button>
+      <button id="open-options" type="button">Options</button>
+    </div>
+
+    <p id="error" class="error" role="alert" hidden>Couldn’t save this tab as PDF.</p>
+    <p class="hint"><kbd>Ctrl+P</kbd> opens Firefox’s normal print flow.</p>
+  </main>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
